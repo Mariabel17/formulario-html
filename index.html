@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container md">
+        <div class="card shadow-sm">
+            <div class="card-header">
+                <h3 class="mb-0">Payment form example</h3>
+            </div>
+
+            <div class="card-body">
+
+                <div class="alert alert-danger" role="alert"> <!----Alerta-->
+                    Some fields are missing
+                </div>
+
+                <form class="form">
+
+                    <div class="row mb-3">
+                        <div class="col-md-6 col-lg-4 mb-3">
+                            <label for="card" class="form-label">Card #</label>
+                            <input type="text" class="form-control" id="card" placeholder="XXXXXXXXXXXXXXXXXX">
+                        </div>
+
+                        <div class="col-md-3 col-lg-2 mb-3">
+                            <label for="cvc" class="form-label">CVC #</label>
+                            <input type="text" class="form-control" id="cvc" placeholder="000">
+                        </div>
+
+                        <div class="col-md-3 col-lg-2 mb-3">
+                            <label for="amount" class="form-label">Amount</label>
+                            <div class="input-group">
+                                <input type="text" class="form-control" id="amount" placeholder="Amount">
+                                <span class="input-group">$</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="row mb-3">
+                        <div class="col-md-6 mb-3">
+                            <label for="firstName" class="form-label">First Name</label>
+                            <input type="text" class="form-control" id="firstName">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="lastName" class="form-label">Last Name</label>
+                            <input type="text" class="form-control" id="lastName">
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6 mb-3">
+                            <label for="city" class="form-label">City</label>
+                            <input type="text" class="form-control" id="city">
+                        </div>
+
+                        <div class="col-md-3 mb-3">
+                            <label for="state" class="form-label">State</label>
+                            <select class="form-select form-select-sm" aria-label="Small select example">
+                                <option selected>Pick at state</option>
+                                <option value="1">España</option>
+                                <option value="2">Francia</option>
+                                <option value="3">Portugal</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-3 mb-3">
+                            <label for="postal" class="form-label">Postal Code</label>
+                            <input type="text" class="form-control" id="postal">
+                        </div>
+
+
+                        <div class="mb-3">
+                            <label class="form-label">We accept:</label><br>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                                <label class="form-check-label" for="radioDefault1">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" width="40"
+                                        class="me-2">
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"
+                                    checked>
+                                <label class="form-check-label" for="radioDefault2">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/MasterCard_Logo.svg/1024px-MasterCard_Logo.svg.png"
+                                        width="40" class="me-2">
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                                <label class="form-check-label" for="radioDefault1">
+                                    <img src="data:image/jpeg;base64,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"
+                                        width="40" class="me-2">
+
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"
+                                    checked>
+                                <label class="form-check-label" for="radioDefault2">
+                                    <img src="data:image/png;base64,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"
+                                        width="40" width="40" class="me-2">
+                                </label>
+                            </div>
+
+
+                        </div>
+                    </div>
+
+                    <div class="card shadow-sm mb-3 p-3">
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-secondary me-2">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Send</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
